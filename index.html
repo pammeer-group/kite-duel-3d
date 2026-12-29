@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kite Duel 3D</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header><span>You <meter id="hp" max="100" value="100"></meter></span><b id="score">0 : 0</b><span>Rival <meter id="rhp" max="100" value="100"></meter></span></header>
+<div id="panel">
+  <h1>Kite Duel 3D</h1>
+  <p id="msg">Cross the red kite’s string, then hold Pull to cut it. First to 3 wins.</p>
+  <p>Move with arrow keys or drag. Pull with Space or the button.</p>
+  <p><label>Difficulty <select id="level"><option value="0">Beginner</option><option value="1" selected>Skilled</option><option value="2">Ustad (master)</option></select></label></p>
+  <button id="start">Start match</button>
+</div>
+<div id="info"></div>
+<button id="pull">Pull</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="src/rules.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
