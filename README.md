@@ -24,4 +24,4 @@ Open `index.html` in a browser (internet needed to load Three.js).
 Two players, high scores, more kite designs.
 
 ## Credits
-Built with help from Claude (AI).
+Made by PAMMEER-GROUP.
